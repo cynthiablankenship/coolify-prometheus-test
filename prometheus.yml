@@ -6,3 +6,9 @@ scrape_configs:
     static_configs:
       - targets:
           - "localhost:9090"
+
+  - job_name: "coolify-node-test"
+    metrics_path: "/metrics"
+    static_configs:
+      - targets:
+          - "10.0.3.1:3002"
